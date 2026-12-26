@@ -41,7 +41,9 @@
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 
 </div>
+
 **Data Engineering & Processing**
+
 <div align='center'>
   
 ![Apache Airflow](https://img.shields.io/badge/Apache_Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)
@@ -50,7 +52,9 @@
 ![SSIS](https://img.shields.io/badge/SSIS-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 </div>
+
 **Cloud & Infrastructure**
+
 <div align='center'>
   
 ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
@@ -58,20 +62,25 @@
 ![Cloud Storage](https://img.shields.io/badge/Cloud_Storage-4285F4?style=flat-square&logo=googlecloudstorage&logoColor=white)
 ![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white)
 </div>
+
 **DevOps & Development Tools**
+
 <div align='center'>
   
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 </div>
+
 **Data Analytics & Machine Learning**
+
 <div align='center'>
   
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 ![Scikit Learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 </div>
+
 ## 🏗️ Data Engineering Expertise
 
 | Area | Technologies & Concepts |
@@ -135,23 +144,6 @@ A sales data warehouse built to support structured reporting and business analys
 
 **Stack:** SQL Server • SSIS • SQL • Power BI
 
-### 4. Air Quality Prediction in Morocco
-**Machine Learning | Environmental Data**
-
-Machine learning models for predicting air quality indicators using Moroccan environmental data.
-
-[View Repository](https://github.com/CHAYMAEHANINI/Air_Quality_Prediction_in_Morocco_Using_Machine_Learning)
-
-**Stack:** Python • Pandas • Scikit-learn
-
-### 5. Smart Waste Management System
-**IoT & Computer Vision**
-
-A smart waste management solution combining object detection and automated bin monitoring.
-
-[View Repository](https://github.com/CHAYMAEHANINI/SMART-WASTE-MANAGEMENT-SYSTEM)
-
-**Stack:** Python • YOLOv5 • Raspberry Pi • IoT
 
 ---
 
